@@ -3,12 +3,16 @@
 ## Descrição
 
 Este é um projeto de um formulário de cadastro de usuário simples, desenvolvido com HTML, CSS e JavaScript. O formulário inclui validação de campos e integração com a API ViaCEP para preenchimento automático do endereço a partir do CEP.
+<img width="1365" height="608" alt="image" src="https://github.com/user-attachments/assets/e2b7f9d1-6c9e-472d-a710-d59dfd5d5654" />
+
+[Vercel](https://cadastro-usuario-six.vercel.app/ "Acessar Formulário")
+
 
 ## Funcionalidades
 
 - **Formulário de Cadastro:** Coleta de informações do usuário, como nome, sobrenome, e-mail, senha e endereço.
 - **Validação de Campos:** Todos os campos do formulário são validados antes do envio, garantindo que os dados estejam no formato correto.
-- **Preenchimento Automático de Endereço:** Ao inserir o CEP, o formulário busca e preenche automaticamente os campos de rua, bairro, cidade e estado, utilizando a API [ViaCEP](https://viacep.com.br/).
+- **Preenchimento Automático de Endereço:** Ao inserir o CEP, o formulário busca e preenche automaticamente os campos de rua, bairro, cidade e estado, utilizando a API [ViaCEP](https://viacep.com.br/ "Abrir Documentação da API").
 - **Interface Responsiva:** O layout do formulário se adapta a diferentes tamanhos de tela, graças ao uso do framework Bootstrap.
 - **Modal de Sucesso:** Após o envio bem-sucedido do formulário, uma mensagem de sucesso é exibida em um modal.
 
